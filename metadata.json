@@ -1,0 +1,6 @@
+{
+  "name": "VM Player",
+  "description": "Premium all-in-one native Android music and video player with local MediaStore discovery, Media3 ExoPlayer, background MediaSession playback, playlists, and AMOLED dark UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">VM Player</string>
+    <string name="app_tagline">Your Music. Your Videos. Your Player.</string>
+    <string name="playback_notification_channel_name">Media Playback</string>
+    <string name="playback_notification_channel_desc">Controls for active music playback</string>
+</resources>
